@@ -1,2 +1,2 @@
-django==3.2.25
+django==5.2.20
 requests==2.32.4
