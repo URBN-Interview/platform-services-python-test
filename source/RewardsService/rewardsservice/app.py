@@ -25,6 +25,7 @@ def main():
     tornado.options.parse_command_line()
     http_server = tornado.httpserver.HTTPServer(app, xheaders=True)
     http_server.listen(options.port)
+    #port defined in settings.py
 
     logger.info('Tornado server started on port {}'.format(options.port))
 
